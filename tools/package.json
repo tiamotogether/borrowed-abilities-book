@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "markdown-it": "15.3.0"
+  },
+  "name": "borrowed-abilities-book-tools",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build-book.cjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
