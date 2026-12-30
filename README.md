@@ -2,25 +2,36 @@
 
 **AI时代，怎么判断哪些本事真是你的**
 
-如果明天AI消失，你的哪些工作会立刻停摆，哪些工作只是变慢？本书从这个问题出发，讨论个人与组织如何辨认借来的能力，保留自己的判断力。
+如果明天AI消失，你的哪些工作会立刻停摆，哪些工作只是变慢？
 
-[开始阅读](chapters/00-preface.md) · [全书原稿](原稿/全书完整版.md) · [判断力自检](appendix/B.md) · [参与修订](CONTRIBUTING.md) · [阅读路线](outline/阅读路线.md)
+本书以“借来的能力 / 自己的能力”为判断轴，讨论AI的边界、数据与成本、个人工作方式和组织能力。每章提供可以拿来检查实际工作的判断力工具箱。
 
-## 这本书适合谁
+[开始阅读](chapters/00-preface.md) · [整本PDF](downloads/borrowed-abilities-v0.1.0-draft.pdf) · [完整Markdown](downloads/borrowed-abilities-v0.1.0-draft.md) · [离线网页](docs/index.html) · [English summary](README_en.md) · [整套下载](downloads/borrowed-abilities-v0.1.0-draft.zip)
 
-- 正在使用AI工作，希望弄清能力边界的个人。
-- 用AI覆盖获客、交付和运营环节的独立工作者。
-- 负责AI项目、组织协作和成果验收的管理者。
+**当前版本：v0.1.0-draft · 2026-12-30 · 修订稿**
 
-## 你能从这里得到什么
+序言、15章正文、3项附录。正文保留作者上传稿，事实核查尚未完成，特别是第4章相关数学事件。引用前请查看[来源登记](research/来源登记.md)。
 
-辨认演示与生产、流畅与可靠之间的差距；算清数据和成本；决定哪些工作可以交给AI、哪些判断需要自己承担；把个人经验整理成他人也能使用的方法。
+## 选择你的阅读方式
 
-## 当前版本
+| 你想怎么读 | 入口 | 使用说明 |
+| --- | --- | --- |
+| 现在开始，逐章阅读 | [序言](chapters/00-preface.md) | 直接在GitHub阅读正文 |
+| 下载到电脑或平板 | [PDF修订稿](downloads/borrowed-abilities-v0.1.0-draft.pdf) | 打开文件页后下载原文件；带书名页、目录和页码 |
+| 离线阅读并搜索全书 | [整本网页文件](docs/index.html) | 下载HTML原文件，用浏览器打开；支持搜索、目录、翻页和手机排版 |
+| 复制笔记或自行排版 | [完整Markdown](downloads/borrowed-abilities-v0.1.0-draft.md) | 内容与作者上传原稿一致 |
 
-2026-12-28书稿整理版：序言、15章正文和3项附录，约6.98万个汉字。正文沿用作者上传稿，整理时仅拆分文件并建立目录。
+网页文件已生成，独立在线阅读网站尚未部署。所有下载文件与[版本清单](downloads/README.md)对应。
 
-本版仍在修订，数字、公司案例、工具价格和引用尚未逐项核实。第4章有关黎曼猜想的叙述尤其需要回查一手来源；详见[整理与待核实说明](整理与待核实说明.md)。
+## 从你的问题开始
+
+| 你现在的问题 | 建议先读 | 可直接使用 |
+| --- | --- | --- |
+| 哪些工作该交给AI，哪些自己保留 | 第7章、第15章 | [能力自测与复盘](examples/能力自测与复盘.md) |
+| 一个AI项目值不值得做 | 第5—6章、第12章 | [判断力自检](appendix/B.md) |
+| 一个人怎样覆盖业务流程 | 第8—10章 | [工具速查](appendix/A.md) |
+| 组织怎样留下人的方法 | 第11章 | 章末判断力工具箱 |
+| 已经开始，怎样发现方向偏了 | 第13—14章 | [常见坑速查](appendix/C.md) |
 
 ## 阅读目录
 
@@ -47,20 +58,18 @@
 - [附录B 判断力自检清单](appendix/B.md)
 - [附录C AI落地常见坑速查](appendix/C.md)
 
-## 怎么读
 
-第一次阅读可从序言开始。要决定一件工作该不该交给AI，可先看第7章；要判断项目做不做，可先看第12章；想盘点自己的能力，可直接阅读第15章并完成附录B的自测。
+## 参与修订
 
-## 参与与反馈
+欢迎提交[事实勘误](https://github.com/tiamotogether/borrowed-abilities-book/issues/new?template=correction.md)、[案例补充](https://github.com/tiamotogether/borrowed-abilities-book/issues/new?template=case.md)和[阅读建议](https://github.com/tiamotogether/borrowed-abilities-book/issues/new?template=reading.md)。请写清章节、原句、问题及来源。[参与说明](CONTRIBUTING.md)列出了审核方式与引用要求。
 
-欢迎提交事实勘误、案例补充和阅读建议。请注明章节、原句、问题和来源；详细规则见[参与说明](CONTRIBUTING.md)。
+## 版本与依据
 
-## 更新与授权
+- [更新记录](CHANGELOG.md)与[版本说明](PUBLICATION.md)
+- [来源登记](research/来源登记.md)与[早期提纲差异](整理与待核实说明.md)
+- [花叔书籍借鉴与落地](outline/花叔书籍借鉴与落地.md)
+- [机器可读目录](book.json)与[文件生成说明](tools/README.md)
 
-更新记录见[CHANGELOG](CHANGELOG.md)。书稿的公开使用许可仍待作者确定；第三方材料的引用范围需分别核实。本仓库准备阶段不擅自添加授权条款。
+## 授权状态
 
-## 配套资料
-
-- [能力自测与复盘](examples/能力自测与复盘.md)：把一次实际工作拆成可独立完成、需要练习和需要核验的步骤。
-- [来源登记](research/来源登记.md)：核查进度与证据要求。
-- [版本与修订说明](PUBLICATION.md)：当前范围、修订顺序与发布边界。
+作者尚未选择公开使用许可，第三方引用范围仍需分别核实。可阅读与下载不等于获得任意转载或商业使用授权。当前以公开修订稿组织项目，许可确认后再更新说明。
