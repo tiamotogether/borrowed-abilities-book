@@ -1,5 +1,7 @@
 # Borrowed Abilities
 
+![Borrowed Abilities: personal judgment on a solid foundation, supported by removable external tool modules.](assets/project-hero.png)
+
 **A Chinese-language manuscript about recognizing which abilities remain yours when AI is unavailable.**
 
 The central question: if AI disappeared tomorrow, which parts of your work would stop, and which would merely slow down?
