@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-draft",
+  "version": "0.2.0-draft",
   "date": "2026-12-30",
   "title": "你借来的能力",
   "subtitle": "AI时代，怎么判断哪些本事真是你的",
@@ -8,8 +8,8 @@
   "sha256": "33053b393fc16ca96bd9765d7cd02c1e55fd66bc1efe0b633840fea850b0d0d8",
   "reading": "docs/index.html",
   "downloads": {
-    "markdown": "downloads/borrowed-abilities-v0.1.0-draft.md",
-    "pdf": "downloads/borrowed-abilities-v0.1.0-draft.pdf"
+    "markdown": "downloads/borrowed-abilities-v0.2.0-draft.md",
+    "pdf": "downloads/borrowed-abilities-v0.2.0-draft.pdf"
   },
   "chapters": [
     {

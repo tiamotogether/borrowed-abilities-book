@@ -1,0 +1,53 @@
+/* Layout reference: OPC大赛新星_整书阅读版, B5 176 × 250 mm. */
+:root{--ink:#15191e;--accent:#124bcd;--paper:#fff;--line:#dce6fa;--orange:#ff7a32}
+body{background:#fff;font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;line-height:1.65}
+.toolbar{background:#fff;border-bottom-color:#dce6fa}.sidebar{background:#fff}.sidebar a{color:#124bcd}
+.cover{background:#124bcd;color:#fff;border:0;padding:44px 42px 32px;position:relative;overflow:hidden;margin-bottom:45px}
+.cover .eyebrow{color:#fff;letter-spacing:.1em;border-bottom:1px solid #ffffff55;padding-bottom:12px;font-size:12px}
+.cover h1{color:#fff;font-size:64px;line-height:1.16;margin:30px 0 22px;font-weight:800;letter-spacing:0}.cover h1 span{display:block}
+.cover .subtitle{color:#fff;font-size:24px;line-height:1.5;font-weight:600;max-width:520px}
+.cover .question{color:#fff;border-color:#ff7a32;font:16px/1.8 'Noto Sans CJK SC',sans-serif;margin:32px 0;padding-left:14px}
+.cover .status{background:#f4f7ff;color:#5d687a;font-size:12px;line-height:1.65;border-top:3px solid #ff7a32}
+.cover>p:not([class]){font-size:13px;color:#e4ecff}.book-section{line-height:1.65}.book-section h1{font-weight:700}.book-section h2{color:#15191e;font-size:22px}.book-section p{margin-bottom:.65em}
+.chapter-kicker{font-weight:700;font-size:13px;color:#124bcd;letter-spacing:.06em;margin:0 0 18px!important}
+.part-divider{margin:46px 0;padding:38px 0 50px;border-top:1px solid #dce6fa;border-bottom:1px solid #dce6fa}
+.part-label{color:#124bcd;font-weight:700;font-size:13px}.part-number{font-size:110px;line-height:1.1;font-weight:800;color:#124bcd;margin:22px 0 30px}.part-divider h1{color:#124bcd;font-size:36px;margin:0 0 25px}.part-subtitle{font-size:24px;font-weight:700;max-width:560px}.part-rule{width:42px;height:3px;background:#ff7a32;margin:35px 0}.part-desc{font-size:15px;max-width:560px}
+.toolbox{margin:35px 0 5px;border-top:2px solid #124bcd;padding:18px 0 0}.toolbox h2{color:#124bcd;margin-top:0}.toolbox table{margin-bottom:0}
+table{font-family:'Noto Sans CJK SC',sans-serif;border:0}thead th{background:#124bcd;color:#fff;border-color:#fff}tbody td{background:#edf3ff;border-color:#fff}tbody tr:nth-child(even) td{background:#f6f8ff}
+@media(max-width:680px){.cover{margin:0 -20px 35px;padding:30px 22px}.cover h1{font-size:50px}.cover .subtitle{font-size:20px}.cover .question{font-size:15px}.cover .status{font-size:11px}.part-number{font-size:90px}.part-divider h1{font-size:29px}.part-subtitle{font-size:21px}}
+@media print{
+ @page{size:176mm 250mm;margin:28mm 20mm 20mm}
+ @page:first{margin:0}
+ html,body{background:#fff;color:#15191e;font-family:'Noto Sans CJK SC',sans-serif;font-size:10pt;line-height:15pt}
+ main{margin:0;padding:0;max-width:none}
+ .cover{width:176mm;height:250mm;margin:0;padding:17mm 15mm 15mm;background:#124bcd;color:#fff;break-after:page;border:0}
+ .cover .eyebrow{color:white;font-size:8pt;line-height:12pt;padding-bottom:5mm;margin:0}
+ .cover h1{font-size:55pt;line-height:62pt;font-weight:800;margin:12mm 0 8mm;color:white;letter-spacing:0}
+ .cover .subtitle{color:white;font-size:16pt;line-height:24pt;font-weight:600;margin:0 0 9mm}
+ .cover .question{color:#fff;font-size:10pt;line-height:16pt;margin:6mm 0 10mm;border-left:3pt solid #ff7a32;padding-left:4mm}
+ .cover>p:not([class]){font-size:9pt;line-height:14pt;color:#fff;margin:0 0 10mm}
+ .cover .status{position:absolute;left:0;right:0;bottom:0;max-width:none;width:176mm;min-height:37mm;background:#f4f7ff;border-top:0;padding:7mm 15mm;font-size:8pt;line-height:12pt;color:#5d687a}
+ .cover .status:before{content:'';display:block;position:absolute;top:0;left:15mm;width:13mm;height:2mm;background:#ff7a32}
+ .print-toc{display:block;break-after:page;font:10pt/15pt 'Noto Sans CJK SC',sans-serif}
+ .print-toc h1{font-size:23pt;line-height:30pt;color:#124bcd;margin:0 0 8mm;font-weight:700}
+ .print-toc ol{list-style:none;padding:0;margin:0}.print-toc li{margin:0;padding:1.5mm 0;border-bottom:.4pt solid #dce6fa;break-inside:avoid}
+ .print-toc a{display:flex;justify-content:space-between;align-items:baseline;gap:8mm;font-size:9.2pt;line-height:15pt;color:#15191e}.toc-page{font-size:10pt;font-weight:700;color:#124bcd;white-space:nowrap}.toc-part{color:#124bcd;font-weight:700;font-size:11pt;margin:7mm 0 3mm}
+ .print-toc>p{font-size:8pt;color:#5d687a;margin:7mm 0}
+ .part-divider{height:202mm;margin:0;padding:3mm 0 0;border:0;break-before:page;break-after:page;position:relative}
+ .part-label{font-size:10pt;line-height:15pt;margin:0 0 12mm}.part-number{font-size:100pt;line-height:110pt;margin:0 0 17mm;font-weight:800;color:#124bcd}
+ .part-divider h1{font-size:29pt;line-height:38pt;margin:0 0 11mm;color:#124bcd}.part-subtitle{font-size:21pt;line-height:28pt;font-weight:700;margin:0;max-width:136mm}.part-rule{margin:15mm 0 8mm;height:1pt;width:16mm}.part-desc{font-size:10pt;line-height:15pt;max-width:136mm;margin:0}
+ .book-section{padding:0;border:0;break-before:page;font:10pt/15pt 'Noto Sans CJK SC',sans-serif}
+ .chapter-kicker{font-size:9pt;line-height:15pt;color:#124bcd;font-weight:700;margin:0 0 5mm!important}
+ .book-section>h1{font-family:'Noto Sans CJK SC',sans-serif;font-size:23pt;line-height:30pt;font-weight:700;color:#15191e;margin:0 0 6mm}
+ .book-section h2{font-family:'Noto Sans CJK SC',sans-serif;font-size:12pt;line-height:18pt;font-weight:700;margin:7mm 0 3mm;color:#15191e}
+ .book-section h3{font-size:10pt;line-height:15pt;margin:5mm 0 2mm}
+ .book-section p{font:10pt/15pt 'Noto Sans CJK SC',sans-serif;margin:0 0 6pt;text-align:left;orphans:3;widows:3}
+ .book-section li{font-size:10pt;line-height:15pt;margin:0 0 3pt}
+ .book-section ul,.book-section ol{padding-left:6mm;margin:3mm 0 5mm}
+ .toolbox{break-before:auto;margin:7mm 0 0;border-top:1pt solid #124bcd;padding-top:4mm}.toolbox h2{color:#124bcd;margin-top:0}
+ table{font:8.5pt/12.5pt 'Noto Sans CJK SC',sans-serif;margin:5mm 0;table-layout:fixed;border:0}
+ th,td{padding:2.4mm 2mm;border:.7pt solid white;vertical-align:top;overflow-wrap:anywhere}th{font-weight:700}
+ thead th{background:#124bcd;color:#fff}tbody td{background:#edf3ff;color:#15191e}tbody tr:nth-child(even) td{background:#f5f8ff}
+ tr{break-inside:avoid}thead{display:table-header-group}blockquote{padding-left:4mm;border-left:2pt solid #124bcd;font-size:10pt;line-height:15pt;margin:4mm 0}pre{font-size:8pt;line-height:12pt;background:#edf3ff;padding:3mm;break-inside:auto}
+ .chapter-nav,.top-link{display:none!important}hr{margin:5mm 0;border-top:.4pt solid #dce6fa}
+}

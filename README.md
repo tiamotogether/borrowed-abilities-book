@@ -6,9 +6,9 @@
 
 本书以“借来的能力 / 自己的能力”为判断轴，讨论AI的边界、数据与成本、个人工作方式和组织能力。每章提供可以拿来检查实际工作的判断力工具箱。
 
-[开始阅读](chapters/00-preface.md) · [整本PDF](downloads/borrowed-abilities-v0.1.0-draft.pdf) · [完整Markdown](downloads/borrowed-abilities-v0.1.0-draft.md) · [离线网页](docs/index.html) · [English summary](README_en.md) · [整套下载](downloads/borrowed-abilities-v0.1.0-draft.zip)
+[开始阅读](chapters/00-preface.md) · [整本PDF](downloads/borrowed-abilities-v0.2.0-draft.pdf) · [完整Markdown](downloads/borrowed-abilities-v0.2.0-draft.md) · [离线网页](docs/index.html) · [English summary](README_en.md) · [整套下载](downloads/borrowed-abilities-v0.2.0-draft.zip)
 
-**当前版本：v0.1.0-draft · 2026-12-30 · 修订稿**
+**当前版本：v0.2.0-draft · 2026-12-30 · 修订稿**
 
 序言、15章正文、3项附录。正文保留作者上传稿，事实核查尚未完成，特别是第4章相关数学事件。引用前请查看[来源登记](research/来源登记.md)。
 
@@ -17,9 +17,9 @@
 | 你想怎么读 | 入口 | 使用说明 |
 | --- | --- | --- |
 | 现在开始，逐章阅读 | [序言](chapters/00-preface.md) | 直接在GitHub阅读正文 |
-| 下载到电脑或平板 | [PDF修订稿](downloads/borrowed-abilities-v0.1.0-draft.pdf) | 打开文件页后下载原文件；带书名页、目录和页码 |
+| 下载到电脑或平板 | [PDF修订稿](downloads/borrowed-abilities-v0.2.0-draft.pdf) | 打开文件页后下载原文件；带书名页、目录和页码 |
 | 离线阅读并搜索全书 | [整本网页文件](docs/index.html) | 下载HTML原文件，用浏览器打开；支持搜索、目录、翻页和手机排版 |
-| 复制笔记或自行排版 | [完整Markdown](downloads/borrowed-abilities-v0.1.0-draft.md) | 内容与作者上传原稿一致 |
+| 复制笔记或自行排版 | [完整Markdown](downloads/borrowed-abilities-v0.2.0-draft.md) | 内容与作者上传原稿一致 |
 
 网页文件已生成，独立在线阅读网站尚未部署。所有下载文件与[版本清单](downloads/README.md)对应。
 
